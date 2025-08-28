@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitaQuotes Support</title>
+    <meta name="description" content="Get help with GitaQuotes. FAQ, setup steps, and troubleshooting." />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GitaQuotes Support" />
+    <meta property="og:description" content="FAQ, setup steps, and troubleshooting for GitaQuotes." />
+    <meta property="og:url" content="https://your-domain.tld/support.html" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="90">🛟</text></svg>' />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="./index.html">
+          <span class="logo" aria-hidden="true">ॐ</span>
+          <span>GitaQuotes</span>
+        </a>
+        <nav class="nav-actions" aria-label="Primary">
+          <a class="button ghost" href="./index.html">Home</a>
+          <a class="button ghost" href="./support.html" aria-current="page">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="support-hero">
+        <div class="container">
+          <div class="eyebrow"><span aria-hidden="true">🛟</span> Help center</div>
+          <h1>Support</h1>
+          <p class="lead">We're here to help. Find setup instructions and answers to common questions.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container support-grid">
+          <div>
+            <div class="faq-item">
+              <h3>How do I add the GitaQuotes widget?</h3>
+              <ol>
+                <li>Install GitaQuotes from your app store.</li>
+                <li>Long-press your Home Screen and tap the “+” button.</li>
+                <li>Search for “GitaQuotes.”</li>
+                <li>Choose your preferred size and tap Add.</li>
+              </ol>
+            </div>
+
+            <div class="faq-item">
+              <h3>Where do the quotes come from?</h3>
+              <p>Verses are from the Bhagavad Gita. Each quote includes the chapter and verse number for accurate reference.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3>Can I change themes or fonts?</h3>
+              <p>GitaQuotes respects your device light/dark setting. Additional customization may be added in future updates.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3>The widget shows no quote today. What can I do?</h3>
+              <ul>
+                <li>Ensure you have internet connectivity.</li>
+                <li>Open the app once to refresh the widget data.</li>
+                <li>Restart your device if the problem persists.</li>
+              </ul>
+            </div>
+
+            <div class="faq-item">
+              <h3>Privacy</h3>
+              <p>GitaQuotes does not collect personal information. Quotes are delivered securely and used only to display content on your device.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> GitaQuotes</div>
+        <nav style="display:flex; gap:12px;">
+          <a href="./index.html">Home</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+  </html>
+
+

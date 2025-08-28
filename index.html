@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitaQuotes — Daily Bhagavad Gita quotes on your Home Screen</title>
+    <meta name="description" content="GitaQuotes brings daily Bhagavad Gita wisdom to your Home Screen with a beautiful widget and clear verse citations." />
+    <meta name="keywords" content="Bhagavad Gita, quotes, daily quotes, widget, iOS widget, Android widget, scripture" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GitaQuotes — Daily Gita quotes on your Home Screen" />
+    <meta property="og:description" content="Daily Bhagavad Gita wisdom delivered to your Home Screen with verse citations." />
+    <meta property="og:url" content="https://your-domain.tld/" />
+    <!-- Set your hosted image URL when available -->
+    <!-- <meta property="og:image" content="https://your-domain.tld/og-image.png" /> -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="GitaQuotes — Daily Gita quotes on your Home Screen" />
+    <meta name="twitter:description" content="Daily Bhagavad Gita wisdom delivered to your Home Screen with verse citations." />
+
+    <!-- iOS Smart App Banner (replace YOUR_APP_ID) -->
+    <!-- <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID, affiliate-data=, app-argument=" /> -->
+
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!-- Minimal inline favicon as SVG (emoji) -->
+    <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="90">📜</text></svg>' />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="/">
+          <span class="logo" aria-hidden="true">ॐ</span>
+          <span>GitaQuotes</span>
+        </a>
+        <nav class="nav-actions" aria-label="Primary">
+          <a class="button ghost" href="./index.html" aria-current="page">Home</a>
+          <a class="button ghost" href="./support.html">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow"><span aria-hidden="true">✨</span> Daily Gita wisdom, beautifully delivered</div>
+            <h1>Daily Bhagavad Gita quotes on your Home Screen</h1>
+            <p class="lead">GitaQuotes is a clean, minimal widget that surfaces one carefully selected Gita verse each day — always with chapter and verse cited.</p>
+            <p class="muted" style="margin-top:0;">Search “GitaQuotes” on the App Store.</p>
+          </div>
+          <div class="hero-visual">
+            <div class="widget-preview" role="img" aria-label="Widget preview showing a Gita quote and verse citation">
+              <div class="widget-header">
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span class="dot"></span>
+                  <span class="dot" style="background: var(--brand-400);"></span>
+                  <span class="dot" style="background: var(--brand-300);"></span>
+                </div>
+                <span style="font-weight:700; color: var(--muted);">GitaQuotes</span>
+              </div>
+              <div class="quote">“You have a right to perform your prescribed duty, but you are not entitled to the fruits of action.”</div>
+              <div class="verse">Bhagavad Gita 2.47</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Thoughtfully minimal, purposefully calming</h2>
+          <p class="muted">Made to fit in, not shout. Built for focus, reflection, and a daily dose of wisdom.</p>
+          <div class="features" aria-label="Feature list">
+            <div class="card">
+              <div class="icon" aria-hidden="true">📅</div>
+              <h3>Daily quotes</h3>
+              <p>Fresh verse surfaced each day to gently anchor your routine.</p>
+            </div>
+            <div class="card">
+              <div class="icon" aria-hidden="true">🧘</div>
+              <h3>Verse citations</h3>
+              <p>Always shows the chapter and verse for accurate reference.</p>
+            </div>
+            <div class="card">
+              <div class="icon" aria-hidden="true">🖼️</div>
+              <h3>Widget ready</h3>
+              <p>Designed for your Home Screen — works in light and dark mode.</p>
+            </div>
+            <div class="card">
+              <div class="icon" aria-hidden="true">⚙️</div>
+              <h3>Simple controls</h3>
+              <p>Minimal settings so the verse stays front and center.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="get-the-app" class="section">
+        <div class="container">
+          <div class="card" style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+            <div>
+              <h3 style="margin:0 0 4px;">Ready when you are</h3>
+              <p class="muted" style="margin:0;">Search “GitaQuotes” on the App Store.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> GitaQuotes</div>
+        <nav style="display:flex; gap:12px;">
+          <a href="./support.html">Support</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+  </html>
+
+
