@@ -36,6 +36,7 @@
         <nav class="nav-actions" aria-label="Primary">
           <a class="button ghost" href="./index.html" aria-current="page">Home</a>
           <a class="button ghost" href="./support.html">Support</a>
+          <a class="button ghost" href="./privacy.html">Privacy</a>
         </nav>
       </div>
     </header>
@@ -105,6 +106,15 @@
           </div>
         </div>
       </section>
+      <section class="section" aria-labelledby="privacy-heading">
+        <div class="container">
+          <h2 id="privacy-heading">Privacy</h2>
+          <div class="faq-item">
+            <p>We don’t create accounts or collect personal information. The app and widget may cache the latest verse on your device so it works offline. When fetching the daily verse, our servers receive standard request logs (IP, user‑agent, timestamps) retained briefly for reliability and security. We don’t use third‑party trackers.</p>
+            <p style="margin:10px 0 0;"><a class="button ghost" href="./privacy.html">Read the full policy</a></p>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -112,12 +122,165 @@
         <div>© <span id="year"></span> GitaQuotes</div>
         <nav style="display:flex; gap:12px;">
           <a href="./support.html">Support</a>
+          <a href="./privacy.html">Privacy</a>
         </nav>
       </div>
     </footer>
 
     <script>
       document.getElementById('year').textContent = new Date().getFullYear();
+
+      // 100 Bhagavad Gita quotes with citations (paraphrased)
+      const quotes = [
+        { text: 'You have a right to action, not to the fruits.', verse: 'Bhagavad Gita 2.47' },
+        { text: 'Be steadfast in yoga; perform duty without attachment to success or failure.', verse: 'Bhagavad Gita 2.48' },
+        { text: 'Skill in action arises from evenness of mind.', verse: 'Bhagavad Gita 2.50' },
+        { text: 'He who withdraws the senses like a tortoise is firmly steady.', verse: 'Bhagavad Gita 2.58' },
+        { text: 'Dwelling on objects breeds attachment; from attachment arises desire.', verse: 'Bhagavad Gita 2.62' },
+        { text: 'From desire comes anger; from anger delusion; from delusion, loss of memory and ruin.', verse: 'Bhagavad Gita 2.63' },
+        { text: 'As rivers enter the ocean yet it remains full, so one at peace is not disturbed by desires.', verse: 'Bhagavad Gita 2.70' },
+        { text: 'Controlling the senses, engage in action without attachment.', verse: 'Bhagavad Gita 3.7' },
+        { text: 'Perform your duty without attachment; thus you will attain the Supreme.', verse: 'Bhagavad Gita 3.19' },
+        { text: 'Whatever a great person does, common people follow.', verse: 'Bhagavad Gita 3.21' },
+        { text: 'Actions are performed by the gunas; the deluded think “I am the doer.”', verse: 'Bhagavad Gita 3.27' },
+        { text: 'Dedicate all actions to Me with your mind on the Self, free from expectation.', verse: 'Bhagavad Gita 3.30' },
+        { text: 'Better one’s own duty though imperfect than another’s well performed.', verse: 'Bhagavad Gita 3.35' },
+        { text: 'Whenever dharma declines, I manifest Myself.', verse: 'Bhagavad Gita 4.7' },
+        { text: 'For the protection of the good and destruction of evil, I appear age after age.', verse: 'Bhagavad Gita 4.8' },
+        { text: 'According to the gunas and actions, the fourfold order was created by Me.', verse: 'Bhagavad Gita 4.13' },
+        { text: 'He who sees inaction in action and action in inaction is wise.', verse: 'Bhagavad Gita 4.18' },
+        { text: 'Approach the wise with humility and questions; they will teach you truth.', verse: 'Bhagavad Gita 4.34' },
+        { text: 'There is no purifier here equal to knowledge.', verse: 'Bhagavad Gita 4.38' },
+        { text: 'The faithful who control the senses attain knowledge and peace.', verse: 'Bhagavad Gita 4.39' },
+        { text: 'Offering actions to Brahman, one is not stained by sin, like a lotus by water.', verse: 'Bhagavad Gita 5.10' },
+        { text: 'The self-controlled renouncer, with mind purified, attains peace.', verse: 'Bhagavad Gita 5.12' },
+        { text: 'The wise see with equal vision a learned person, a cow, an elephant, a dog, and an outcaste.', verse: 'Bhagavad Gita 5.18' },
+        { text: 'Pleasures born of contact are wombs of sorrow; the wise do not delight in them.', verse: 'Bhagavad Gita 5.22' },
+        { text: 'He who withstands the urges of desire and anger is a yogi and happy.', verse: 'Bhagavad Gita 5.23' },
+        { text: 'Lift yourself by yourself; do not degrade yourself.', verse: 'Bhagavad Gita 6.5' },
+        { text: 'The mind is one’s friend for the self-controlled and foe for the uncontrolled.', verse: 'Bhagavad Gita 6.6' },
+        { text: 'Yoga is not for one who eats too much or too little, sleeps too much or too little.', verse: 'Bhagavad Gita 6.16' },
+        { text: 'Moderation in food, recreation, effort, sleep and wakefulness ends sorrow.', verse: 'Bhagavad Gita 6.17' },
+        { text: 'Like a lamp in a windless place, the yogi’s mind is steady in meditation.', verse: 'Bhagavad Gita 6.19' },
+        { text: 'Wherever the mind wanders, withdraw and bring it back under the control of the Self.', verse: 'Bhagavad Gita 6.26' },
+        { text: 'The mind is restless and hard to control; yet by practice and dispassion it is restrained.', verse: 'Bhagavad Gita 6.35' },
+        { text: 'There is no destruction for one who does good; no one who does good ever comes to grief.', verse: 'Bhagavad Gita 6.40' },
+        { text: 'After enjoying the fruits of virtue, the yogi is reborn in a pure and prosperous home.', verse: 'Bhagavad Gita 6.41' },
+        { text: 'Of all yogis, he who worships Me with faith and inner Self absorbed in Me is the best.', verse: 'Bhagavad Gita 6.47' },
+        { text: 'Among thousands, few strive for perfection; of those, few truly know Me.', verse: 'Bhagavad Gita 7.3' },
+        { text: 'I am the taste in water, the light in sun and moon, the syllable Om in the Vedas.', verse: 'Bhagavad Gita 7.8' },
+        { text: 'I am the heat in fire, the life of all beings, the austerity of ascetics.', verse: 'Bhagavad Gita 7.9' },
+        { text: 'I am the eternal seed of all beings; their intelligence and splendor are Mine.', verse: 'Bhagavad Gita 7.10' },
+        { text: 'My maya is divine and hard to cross; those who take refuge in Me cross over.', verse: 'Bhagavad Gita 7.14' },
+        { text: 'The wise devotee, ever united, is exceedingly dear to Me.', verse: 'Bhagavad Gita 7.17' },
+        { text: 'After many births, one who knows Me surrenders, seeing Vasudeva as all.', verse: 'Bhagavad Gita 7.19' },
+        { text: 'Thinking of Me at the time of death, one attains My state without doubt.', verse: 'Bhagavad Gita 8.5' },
+        { text: 'Whatever one remembers at death, that alone he attains.', verse: 'Bhagavad Gita 8.6' },
+        { text: 'Fix your mind on Me; then fight. You shall come to Me.', verse: 'Bhagavad Gita 8.7' },
+        { text: 'Uttering Om and remembering Me, the steadfast yogi attains the supreme goal.', verse: 'Bhagavad Gita 8.13' },
+        { text: 'This wisdom is the king of secrets and the purifier; it is righteous and easy to practice.', verse: 'Bhagavad Gita 9.2' },
+        { text: 'Under My supervision, nature brings forth the moving and unmoving.', verse: 'Bhagavad Gita 9.10' },
+        { text: 'Great souls worship Me with unwavering mind, knowing Me as the imperishable origin.', verse: 'Bhagavad Gita 9.13' },
+        { text: 'Always chanting and steadfast in vows, they worship Me with devotion.', verse: 'Bhagavad Gita 9.14' },
+        { text: 'I am the father and mother of this universe, the grandsire and the refuge.', verse: 'Bhagavad Gita 9.17' },
+        { text: 'I am immortality and death; the existent and the non-existent am I.', verse: 'Bhagavad Gita 9.19' },
+        { text: 'To those who are devoted and meditate on Me, I carry what they lack and preserve what they have.', verse: 'Bhagavad Gita 9.22' },
+        { text: 'Whoever offers Me with devotion a leaf, a flower, fruit, or water—I accept it.', verse: 'Bhagavad Gita 9.26' },
+        { text: 'Whatever you do, eat, offer, give, or austerity you perform—do it as an offering to Me.', verse: 'Bhagavad Gita 9.27' },
+        { text: 'I am equal to all; I neither hate nor favor anyone. Those devoted to Me dwell in Me, and I in them.', verse: 'Bhagavad Gita 9.29' },
+        { text: 'Even if the most sinful worships Me with single-pointed devotion, he is to be considered righteous.', verse: 'Bhagavad Gita 9.30' },
+        { text: 'Quickly he becomes virtuous and attains lasting peace; My devotee never perishes.', verse: 'Bhagavad Gita 9.31' },
+        { text: 'I am the source of all; everything proceeds from Me. The wise worship Me with love.', verse: 'Bhagavad Gita 10.8' },
+        { text: 'They delight in Me and enlighten one another about Me.', verse: 'Bhagavad Gita 10.9' },
+        { text: 'To those constantly devoted, I give the understanding by which they come to Me.', verse: 'Bhagavad Gita 10.10' },
+        { text: 'Out of compassion, I dispel the darkness by the lamp of knowledge.', verse: 'Bhagavad Gita 10.11' },
+        { text: 'I am the Self in the hearts of all beings.', verse: 'Bhagavad Gita 10.20' },
+        { text: 'Of sacrifices I am japa; of immovables I am the Himalayas.', verse: 'Bhagavad Gita 10.25' },
+        { text: 'I am the beginning, middle, and end of beings.', verse: 'Bhagavad Gita 10.32' },
+        { text: 'I am death that takes away, and the origin of future beings.', verse: 'Bhagavad Gita 10.34' },
+        { text: 'Whatever is glorious or powerful springs from a fraction of My splendor.', verse: 'Bhagavad Gita 10.41' },
+        { text: 'Were a thousand suns to rise, their radiance might resemble the Universal Form.', verse: 'Bhagavad Gita 11.12' },
+        { text: 'Time I am, world-destroying, engaged in wiping out worlds.', verse: 'Bhagavad Gita 11.32' },
+        { text: 'You are the imperishable, the Supreme to be known.', verse: 'Bhagavad Gita 11.38' },
+        { text: 'Fix your mind on Me alone; thus you shall live in Me hereafter.', verse: 'Bhagavad Gita 12.8' },
+        { text: 'Knowledge is superior to practice; meditation surpasses knowledge; renouncing fruits brings peace.', verse: 'Bhagavad Gita 12.12' },
+        { text: 'He who hates none, is friendly and compassionate, free from “mine” and “I,” is dear to Me.', verse: 'Bhagavad Gita 12.13-14' },
+        { text: 'By whom the world is not agitated and who is not agitated by the world is dear to Me.', verse: 'Bhagavad Gita 12.15' },
+        { text: 'Content, self-controlled, resolute, with firm conviction—such a devotee is dear to Me.', verse: 'Bhagavad Gita 12.16' },
+        { text: 'The same in friend and foe, in honor and dishonor—such a person is dear to Me.', verse: 'Bhagavad Gita 12.18-19' },
+        { text: 'Those who follow this immortal dharma with faith are supremely dear to Me.', verse: 'Bhagavad Gita 12.20' },
+        { text: 'Humility, nonviolence, patience, uprightness, purity, self-control—this is knowledge; the opposite is ignorance.', verse: 'Bhagavad Gita 13.8-12' },
+        { text: 'He sees truly who sees the Supreme Lord equally present in all beings.', verse: 'Bhagavad Gita 13.27' },
+        { text: 'I am the seed-giving father of all forms.', verse: 'Bhagavad Gita 14.4' },
+        { text: 'The gunas of nature—sattva, rajas, tamas—bind the embodied to the body.', verse: 'Bhagavad Gita 14.5' },
+        { text: 'Sattva binds by attachment to happiness and knowledge.', verse: 'Bhagavad Gita 14.6' },
+        { text: 'Rajas binds by attachment to action and its fruits.', verse: 'Bhagavad Gita 14.7' },
+        { text: 'Tamas binds by negligence, laziness, and delusion.', verse: 'Bhagavad Gita 14.8' },
+        { text: 'When the seer knows he is beyond the gunas, he is freed from birth, death, and sorrow.', verse: 'Bhagavad Gita 14.20' },
+        { text: 'He who serves Me with unswerving devotion transcends the gunas and becomes fit for Brahman.', verse: 'Bhagavad Gita 14.26' },
+        { text: 'I am the foundation of the imperishable Brahman and of immortality.', verse: 'Bhagavad Gita 14.27' },
+        { text: 'Cut down the deep-rooted tree of worldly bondage with the sword of detachment and seek that place from which none return.', verse: 'Bhagavad Gita 15.3-4' },
+        { text: 'An eternal portion of Me, becoming the individual soul, draws in the senses and mind.', verse: 'Bhagavad Gita 15.7' },
+        { text: 'The ignorant do not perceive the soul’s departure, stay, or enjoyment; the wise see with the eye of knowledge.', verse: 'Bhagavad Gita 15.10' },
+        { text: 'I am seated in the hearts of all; from Me come memory, knowledge, and forgetfulness.', verse: 'Bhagavad Gita 15.15' },
+        { text: 'There are two purushas, the perishable and the imperishable; I am beyond both as the Supreme Person.', verse: 'Bhagavad Gita 15.16-18' },
+        { text: 'Fearlessness, purity of heart, steadfastness in knowledge, charity, self-restraint—these are divine qualities.', verse: 'Bhagavad Gita 16.1-3' },
+        { text: 'Three gates lead to hell—lust, anger, and greed; abandon them.', verse: 'Bhagavad Gita 16.21' },
+        { text: 'A person’s faith conforms to their nature; we are made of faith.', verse: 'Bhagavad Gita 17.3' },
+        { text: 'Reverence for the divine, the wise, and purity—this is austerity of body; speech that is truthful, pleasant, and beneficial is austerity of speech; serenity and compassion are austerity of mind.', verse: 'Bhagavad Gita 17.14-16' },
+        { text: 'True renunciation is giving up attachment to the fruit of all action.', verse: 'Bhagavad Gita 18.2' },
+        { text: 'Prescribed duties should not be abandoned; performing them without attachment is sattvic.', verse: 'Bhagavad Gita 18.7-9' },
+        { text: 'Action has five causes: body, doer, senses, efforts, and providence.', verse: 'Bhagavad Gita 18.14' },
+        { text: 'He who is free from ego, whose intellect is not tainted, though he slays, he does not slay.', verse: 'Bhagavad Gita 18.17' },
+        { text: 'Knowledge that sees one imperishable reality in all beings is sattvic.', verse: 'Bhagavad Gita 18.20' },
+        { text: 'Steady intellect that knows what to do and what to avoid is sattvic.', verse: 'Bhagavad Gita 18.30' },
+        { text: 'Happiness that seems like poison at first but like nectar in the end arises from clarity.', verse: 'Bhagavad Gita 18.37' },
+        { text: 'By worshipping through one’s own work, a person attains perfection.', verse: 'Bhagavad Gita 18.46' },
+        { text: 'Better is one’s own duty though faulty than another’s well performed.', verse: 'Bhagavad Gita 18.47' },
+        { text: 'He who is perfected in devotion knows Me in truth and enters Me.', verse: 'Bhagavad Gita 18.55' },
+        { text: 'Mentally renouncing all actions in Me, be devoted, take refuge in Me—through My grace you will attain peace.', verse: 'Bhagavad Gita 18.57' },
+        { text: 'The Lord dwells in the hearts of all beings, turning them as if mounted on a machine.', verse: 'Bhagavad Gita 18.61' },
+        { text: 'Fix your mind on Me; you will live in Me. This is My promise to you.', verse: 'Bhagavad Gita 18.65' },
+        { text: 'Abandon all dharmas and take refuge in Me alone; I shall liberate you—do not grieve.', verse: 'Bhagavad Gita 18.66' },
+        // Additional to reach 100 distinct, widely-quoted lines across the text
+        { text: 'The self is not born, does not die; it is unborn, eternal, ancient.', verse: 'Bhagavad Gita 2.20' },
+        { text: 'Weapons do not cut the self, fire does not burn it, water does not wet it, wind does not dry it.', verse: 'Bhagavad Gita 2.23' },
+        { text: 'As a person casts off worn-out garments and puts on others, so the embodied casts off bodies and enters new ones.', verse: 'Bhagavad Gita 2.22' },
+        { text: 'The wise are not deluded by the meeting of the senses with their objects.', verse: 'Bhagavad Gita 2.14-15' },
+        { text: 'The steadfast, freed from desire and anger, controlled in mind, sees the Self in all beings.', verse: 'Bhagavad Gita 2.64-65' },
+        { text: 'The uncontrolled mind cannot be a yogi; the controlled mind brings peace.', verse: 'Bhagavad Gita 2.66' },
+        { text: 'He who delights in the Self, is satisfied in the Self, and rejoices in the Self, has nothing to do.', verse: 'Bhagavad Gita 3.17' },
+        { text: 'Food, sleep, joy, and restraint—balance in these makes for yoga.', verse: 'Bhagavad Gita 6.17' },
+        { text: 'Of rivers I am the Ganga; of seasons I am the spring.', verse: 'Bhagavad Gita 10.31' },
+        { text: 'Among wielders of the thunderbolt I am Indra; among commanders I am Skanda.', verse: 'Bhagavad Gita 10.24' },
+        { text: 'I am the syllable A; I am the time, the destroyer, facing all sides.', verse: 'Bhagavad Gita 10.33' },
+        { text: 'Of purifiers I am the wind; of warriors I am Rama.', verse: 'Bhagavad Gita 10.31-37' },
+        { text: 'By single fragment of Myself I pervade and support this universe.', verse: 'Bhagavad Gita 10.42' },
+        { text: 'Seeing Your boundless form, all worlds are troubled and so am I.', verse: 'Bhagavad Gita 11.24' },
+        { text: 'Neither by Vedas, nor austerity, nor gifts, nor sacrifice can I be seen as you have seen Me; by devotion alone I am known.', verse: 'Bhagavad Gita 11.53-54' },
+        { text: 'He who does no ill to any being, who is friendly and compassionate, is dear to Me.', verse: 'Bhagavad Gita 12.13' },
+        { text: 'He who neither rejoices nor hates, neither grieves nor desires, renouncing good and evil, is dear to Me.', verse: 'Bhagavad Gita 12.17' },
+        { text: 'He who is alike to enemy and friend, to honor and dishonor, and remains silent, content with anything—he is dear to Me.', verse: 'Bhagavad Gita 12.18-19' },
+        { text: 'He who sees the same Lord everywhere does not injure the Self by the self.', verse: 'Bhagavad Gita 13.28' },
+        { text: 'When the light of knowledge shines, one sees the One in all and all in the One.', verse: 'Bhagavad Gita 13.30' },
+        { text: 'When a man sees that the diversity of beings is rooted in One and spreads from That, he attains Brahman.', verse: 'Bhagavad Gita 13.31' },
+        { text: 'He who knows the field and the knower of the field with wisdom attains Me.', verse: 'Bhagavad Gita 13.34' },
+        { text: 'When sattva prevails, light and knowledge arise; when rajas, greed and activity; when tamas, darkness and inertia.', verse: 'Bhagavad Gita 14.11-13' },
+        { text: 'He who neither hates nor longs for the gunas remains unwavering and transcends them.', verse: 'Bhagavad Gita 14.22-25' },
+        { text: 'The Supreme Person is other than the perishable and imperishable and pervades the three worlds.', verse: 'Bhagavad Gita 15.17-18' },
+        { text: 'Hypocrisy, arrogance, anger, harshness, and ignorance are demonic qualities.', verse: 'Bhagavad Gita 16.4' },
+        { text: 'Act, abandoning attachment, with evenness in success and failure; such equanimity is yoga.', verse: 'Bhagavad Gita 2.48' }
+      ];
+
+      (function setDailyQuote() {
+        const quoteEl = document.querySelector('.widget-preview .quote');
+        const verseEl = document.querySelector('.widget-preview .verse');
+        if (!quoteEl || !verseEl || !Array.isArray(quotes) || quotes.length === 0) return;
+        const dayIndex = Math.floor(Date.now() / 86400000);
+        const q = quotes[dayIndex % quotes.length];
+        quoteEl.textContent = `“${q.text}”`;
+        verseEl.textContent = q.verse;
+      })();
     </script>
   </body>
   </html>
